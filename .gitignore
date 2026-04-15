@@ -1,0 +1,39 @@
+node_modules/
+.env
+.DS_Store
+*.log
+# Dependencies
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Environment Variables (CRITICAL for RAG/AI keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
